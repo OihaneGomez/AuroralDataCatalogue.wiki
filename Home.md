@@ -37,7 +37,7 @@ This cataloging service supports a wide range of domains, including mobility, en
 
 Before using the AURORAL Data Catalogue service, ensure you meet the following requirements:
 
-- **AURORAL Platform Account**: You must have an account on the [AURORAL Platform](https://auroral.bavenir.eu/). This is necessary for accessing and managing the data catalog service.
+- **AURORAL Platform Account**: You must have an account on the [AURORAL Platform](https://auroral.bavenir.eu/). This is necessary for accessing the AURORAL middleware and connecting through the node.
   
 - **AURORAL Node Deployment**: You need to have a deployed AURORAL Node in your infrastructure. The node will serve as the interface to register and expose your datasets through the AURORAL middleware.
 
