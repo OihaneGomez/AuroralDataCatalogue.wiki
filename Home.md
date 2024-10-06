@@ -1,5 +1,3 @@
-
-
 # AURORAL Data Catalogue 
 
 ---
@@ -9,7 +7,7 @@
 1. [What is the AURORAL Data Catalogue?](#what-is-the-auroral-data-catalogue)
 2. [Prerequisites](#prerequisites)
 3. [Describing your dataset](#describing-your-dataset)
-4. [How to Register a Dataset](#how-to-register-a-dataset)
+4. [How to Register a Dataset in the Node](#how-to-register-a-dataset-in-the-node)
 5. [Configuring the Service](#configuring-the-service)
 6. [Running the Service](#running-the-service)
 7. [Monitoring and Logging](#monitoring-and-logging)
@@ -87,7 +85,7 @@ Replace the following fields:
 Once this information is set, you are ready to use the AURORAL API to register your dataset.
 
 
-## How to Register a Dataset 
+## How to Register a Dataset in the Node
 
 1. **Access the Node**: - Open a web browser and navigate to the node using its IP address and port. The format is `http://<node-ip>:<port>`. - Example: `http://192.168.1.10:81` or `http://localhost:81`. 
 
@@ -139,3 +137,4 @@ Then click execute and you will receive the following response, with a 201 code 
 ![enter image description here](https://i.postimg.cc/9QR3GB4F/response1.png)
 
 For for detailed instructions on how to submit/update or delete metadata in the Web of Things (WoT) format please refer to the [AURORAL Open API documentation](https://auroralh2020.github.io/auroral-node-agent/) . 
+
