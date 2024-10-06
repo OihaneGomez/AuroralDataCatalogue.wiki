@@ -16,7 +16,7 @@
 
 ---
 
-## 1. What is the AURORAL Data Catalogue? #what-is-the-auroral-data-catalogue
+## What is the AURORAL Data Catalogue?
 
 The AURORAL Data Catalogue is an open data portal that provides a catalog of data resources from the entities participating in the AURORAL project. It serves as a key tool for showcasing and making accessible the datasets created within the project.
 
