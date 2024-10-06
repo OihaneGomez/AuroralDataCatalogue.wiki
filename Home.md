@@ -108,16 +108,22 @@ Once this information is set, you are ready to use the AURORAL API to register y
 	-- **Use Editor**: This allows you to manually input the metadata for the dataset through an editor. 
 	-- **Upload TD**: This allows you to upload a Thing Description (TD) file, which follows the Web of Things (WoT) format.
 
+
 		![enter image description here](https://i.postimg.cc/6pY0ps68/IU-options.png)
-In this case, given that the description of data template is provided, go to Upload TD and copy-paste the description of your data:
+In this case, given that the description of data template is provided, go to Upload TD and copy-paste the thing description of your data in the < Code > tab:
+		
 		![enter image description here](https://i.postimg.cc/7P3SLvmq/TDUI.png)
 Then, click on + Create Item and your dataset description will be created.
 
-After successfully registering the description of your datasets, it will appear in the list of datasets with a **NEW** label, as shown in the image below:
-
-![enter image description here](https://i.postimg.cc/FK0HxvfR/registereditems.png)
+		After successfully registering the description of your datasets, it will appear in the list of datasets with a **NEW** label, as shown in the image below:
 
 
+		![enter image description here](https://i.postimg.cc/FK0HxvfR/registereditems.png)
+
+		By clicking on the item name, you will be able remove or edit the dataset description:
+
+
+		![enter image description here](https://i.postimg.cc/LskZ8L3N/removeedit.png)
 
 
 2.1.**Using the API**:
@@ -130,4 +136,6 @@ Then click execute and you will receive the following response, with a 201 code 
 ![enter image description here](https://i.postimg.cc/9QR3GB4F/response1.png)
 
 For for detailed instructions on how to submit/update or delete metadata in the Web of Things (WoT) format please refer to the [AURORAL Open API documentation](https://auroralh2020.github.io/auroral-node-agent/) . 
+
+
 
