@@ -230,7 +230,7 @@ Once these steps are completed, your dataset will be available to the public thr
 
 ### 1. **How can I edit the photo and description of my organization in the AURORAL Data Catalogue?**
    - To edit the profile photo and description of your organization, you need to fill out a form with the desired information.
-[enter link description here](https://docs.google.com/forms/d/e/1FAIpQLSdqbQialLEPqtUokHXuNoDL4DXFgb52Fd1Ag0xUnfQLUsZ1Mg/viewform?usp=sf_link)
+[Link to the form](https://docs.google.com/forms/d/e/1FAIpQLSdqbQialLEPqtUokHXuNoDL4DXFgb52Fd1Ag0xUnfQLUsZ1Mg/viewform?usp=sf_link)
 
 		Include the new description text and the profile image you want to use, then submit it to the AURORAL support team. 	The data catalogue will be upadted with your changes.
 
