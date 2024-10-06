@@ -1,3 +1,4 @@
+
 # AURORAL Data Catalogue 
 
 ---
@@ -45,8 +46,47 @@ Before using the AURORAL Data Catalogue service, ensure you meet the following r
 
 ---
 ## Describing your dataset
+The datasets in the AURORAL platform are described according to the **Web of Things (WoT) Dictionary**, which allows for standardized metadata representation. You can easily register your dataset by using the following template and replacing the placeholder values with your actual dataset information:
 
+```json
+{
+"td": {
+  "@context": [
+    "https://www.w3.org/2019/wot/td/v1",
+    {
+      "adp": "https://auroral.iot.linkeddata.es/def/adapters#",
+      "om": "http://www.ontology-of-units-of-measure.org/resource/om-2/",
+      "geo": "http://www.w3.org/2003/01/geo/wgs84_pos#",
+      "schema": "https://schema.org/"
+    }
+  ],
+  "security": [
+    "nosec_sc"
+  ],
+  "securityDefinitions": {
+    "nosec_sc": {
+      "scheme": "nosec"
+    }
+  },
+  "title": "The title for your dataset",
+  "@type": "adp:Dataset",
+  "domain": "Your domaain",
+  "provider":"The name of your company/institution",
+  "description": "A description of your dataset",
+  "url": "The url for accessing your data"
+   },
+"avatar": "nostrud sunt"
+} 
+```
 
+Replace the following fields: 
+- `"title"`: Provide the title of your dataset. 
+- `"domain"`: Indicate the domain. Availabe domains are mobility, energy, health, farming, tourism and other. 
+- `"provider"`: Your company or institution's name. 
+- `"description"`: A detailed description of the dataset. 
+- `"url"`: The URL where the dataset can be accessed. 
+
+Once this information is set, you are ready to use the AURORAL API to register your dataset.
 
 
 ## How to Register a Dataset
@@ -60,16 +100,14 @@ Before using the AURORAL Data Catalogue service, ensure you meet the following r
 
 	2.1.**Using the API**:
 
+Go to `/api/registation` and copy the WoT description of your data. 
 
-Domain must be 
+![enter image description here](https://i.postimg.cc/L6ShQnkp/registering1.png)
+Then click execute and you will receive the following response, with a 201 code indicating that it was sucesfully registered:
 
+![enter image description here](https://i.postimg.cc/9QR3GB4F/response1.png)
 
-	For for detailed instructions on how to submit/update or delete metadata in the Web of Things (WoT) format please refer to the [AURORAL Open API documentation](https://auroralh2020.github.io/auroral-node-agent/) . 
-
-
-
+For for detailed instructions on how to submit/update or delete metadata in the Web of Things (WoT) format please refer to the [AURORAL Open API documentation](https://auroralh2020.github.io/auroral-node-agent/) . 
 
 	2.2. **Using the Node UI**: 
-
-
 
