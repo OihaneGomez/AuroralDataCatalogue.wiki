@@ -5,7 +5,7 @@
 ## Table of Contents
 
 1. [What is the AURORAL Data Catalogue?](#what-is-the-auroral-data-catalogue)
-2. [Prerequisites](#2.-prerequisites)
+2. [Prerequisites](#prerequisites)
 3. [Getting Started](#getting-started)
 4. [Configuring the Service](#configuring-the-service)
 5. [Running the Service](#running-the-service)
@@ -30,7 +30,7 @@ This cataloging service supports a wide range of domains, including mobility, en
 
 ---
 
-## 2. Prerequisites
+Prerequisites
 
 Before using the AURORAL Data Catalogue service, ensure you meet the following requirements:
 
