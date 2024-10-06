@@ -1,3 +1,4 @@
+
 # AURORAL Data Catalogue 
 
 ---
@@ -9,9 +10,9 @@
 3. [Describing your dataset](#describing-your-dataset)
 4. [How to Register a Dataset in the Node](#how-to-register-a-dataset-in-the-node)
 5. [How to display it in the AURORAL Data Catalogue](#how-to-display-it-in-the-auroral-data-catalogue)
-8. [Common Issues and Troubleshooting](#common-issues-and-troubleshooting)
-9. [FAQ](#faq)
-10. [References](#references)
+6. [Common Issues and Troubleshooting](#common-issues-and-troubleshooting)
+7. [FAQ](#faq)
+8. [Contact](#contact)
 
 ---
 
@@ -200,11 +201,11 @@ To be able to share data with the community you also need to enable the item (da
    - Click on the dataset you wish to display.
    - Within the item view, click on **Enable Device** to make the dataset active.
    
-   ![enter image description here](https://i.postimg.cc/L58yTHsF/enable2.png)
+	   ![enter image description here](https://i.postimg.cc/L58yTHsF/enable2.png)
    
    - In the **Visibility Level** settings, choose **Public with data under request**. This option allows users to discover the dataset in the catalogue and request access to the data.
 
-![enter image description here](https://i.postimg.cc/hGRpY8Gr/visibility.png)
+		![enter image description here](https://i.postimg.cc/hGRpY8Gr/visibility.png)
 
 **Now you dataset registration process is over!**
 
@@ -214,13 +215,44 @@ To be able to share data with the community you also need to enable the item (da
 Once these steps are completed, your dataset will be available to the public through the AURORAL Data Catalogue.
 
 
+## Common Issues and Troubleshooting
 
-## 7. Common Issues and Troubleshooting
+**What should I do if my dataset doesn’t appear in the catalogue?**
+   - Ensure that you have:
+     - Enabled the dataset item by clicking **Enable Device**.
+     - Set the visibility level to **Public with data under request**.
+     - Waited a few seconds for the catalogue to refresh.
+   - If the issue persists, verify that your node is properly connected to the **Data Catalogue Community** and that there are no network issues. 
 
-(Add your content here...)
-
-## 8. FAQ
-
-(Add your content here...)
 
 
+## FAQ
+
+### 1. **How can I edit the photo and description of my organization in the AURORAL Data Catalogue?**
+   - To edit the profile photo and description of your organization, you need to fill out a form with the desired information.
+[enter link description here](https://docs.google.com/forms/d/e/1FAIpQLSdqbQialLEPqtUokHXuNoDL4DXFgb52Fd1Ag0xUnfQLUsZ1Mg/viewform?usp=sf_link)
+
+		Include the new description text and the profile image you want to use, then submit it to the AURORAL support team. 	The data catalogue will be upadted with your changes.
+
+### 2. **Do I need to update my node every time I register a new dataset?**
+   - **No**, you only need to update your node the first time you use it to register datasets. If you decide to use a different node in the future, you will need to update that new node. However, for the same node, you don't need to repeat this process for subsequent dataset registrations.
+
+### 3. **How long does it take for a dataset to appear in the AURORAL Data Catalogue?**
+   - After enabling the dataset and setting its visibility to "Public with data under request", it should appear in the catalogue within a minute.
+
+### 4. **Can I register multiple datasets through the same node?**
+   - **Yes**, you can register multiple datasets either through the **Node UI** or by uploading multiple **Thing Descriptions (TD)** via the API. Just make sure that each dataset has its unique metadata and is correctly formatted.
+
+### 5. **Can I delete a dataset?**
+   - **Yes**, if a dataset is deleted from the node where it was registered, it will automatically be removed from the AURORAL Data Catalogue as well. This ensures that the catalogue stays up to date with the data available in the nodes. However, please note that the removal process usually takes longer than the registration process to be reflected in the catalogue.
+
+### 6. **Can I make a dataset private after making it public?**
+   - **Yes**, you can change the visibility setting from "Public" to "Private" at any time. Simply access the dataset in the **Items** section, and adjust the visibility level. Once set to private, your dataset will no longer appear in the public catalogue.
+
+### 7. **How do I edit an already registered dataset?**
+   - You can edit the metadata of a dataset through the **Node UI**. Access the dataset via the **Items** section, make the necessary changes, and submit the updated information. The changes will reflect in the AURORAL Data Catalogue shortly after.
+
+
+## Contact
+
+**If you encounter any issues or require further assistance, please do not hesitate to contact Oihane Gómez at oihane.gomezc@deusto.es.**
