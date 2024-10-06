@@ -5,7 +5,7 @@
 ## Table of Contents
 
 1. [What is the AURORAL Data Catalogue?](#what-is-the-auroral-data-catalogue)
-2. [Prerequisites](#prerequisites)
+2. [Prerequisites](#2.-prerequisites)
 3. [Getting Started](#getting-started)
 4. [Configuring the Service](#configuring-the-service)
 5. [Running the Service](#running-the-service)
