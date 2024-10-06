@@ -1,4 +1,5 @@
 
+
 # AURORAL Data Catalogue 
 
 ---
@@ -50,7 +51,6 @@ The datasets in the AURORAL platform are described according to the **Web of Thi
 
 ```json
 {
-"td": {
   "@context": [
     "https://www.w3.org/2019/wot/td/v1",
     {
@@ -74,8 +74,6 @@ The datasets in the AURORAL platform are described according to the **Web of Thi
   "provider":"The name of your company/institution",
   "description": "A description of your dataset",
   "url": "The url for accessing your data"
-   },
-"avatar": "nostrud sunt"
 } 
 ```
 
@@ -127,15 +125,17 @@ Then, click on + Create Item and your dataset description will be created.
 
 
 2.1.**Using the API**:
+		Go to `/api/registation` and copy the WoT description of your data. 
+		**NOTE:** when using the API to register a dataset, it is necessary to make a slight modification to the Thing 	Description (TD). Below, we include the modified TD description that should be used for registration.
+	
 
-Go to `/api/registation` and copy the WoT description of your data. 
+ 
 
 ![enter image description here](https://i.postimg.cc/L6ShQnkp/registering1.png)
-Then click execute and you will receive the following response, with a 201 code indicating that it was sucesfully registered:
 
+ 
+Then click execute and you will receive the following response, with a 201 code indicating that it was sucesfully registered:
+	
 ![enter image description here](https://i.postimg.cc/9QR3GB4F/response1.png)
 
 For for detailed instructions on how to submit/update or delete metadata in the Web of Things (WoT) format please refer to the [AURORAL Open API documentation](https://auroralh2020.github.io/auroral-node-agent/) . 
-
-
-
