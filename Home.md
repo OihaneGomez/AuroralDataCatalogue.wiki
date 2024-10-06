@@ -1,4 +1,3 @@
-
 # AURORAL Data Catalogue 
 
 ---
@@ -36,7 +35,7 @@ Before using the AURORAL Data Catalogue service, ensure you meet the following r
 
 - **AURORAL Platform Account**: You must have an account on the [AURORAL Platform](https://auroral.bavenir.eu/). This is necessary for accessing the AURORAL middleware and connecting through the node.
   
-- **AURORAL Node Deployment**: You need to have a deployed AURORAL Node in your infrastructure. The node will serve as the interface to register and expose your datasets through the AURORAL middleware.
+- **AURORAL Node Deployment**: You need to have a deployed AURORAL Node in your infrastructure. The node will serve as the interface to register and expose your datasets through the AURORAL middleware. You can install your node following the instructions in the [AURORAL Documentation](https://auroral.docs.bavenir.eu/getting_started/install_node/)
 
 - **Community Membership**: Your node must be part of the Data Catalogue community within the AURORAL Neighbourhood Manager. This membership is required to facilitate the exchange of metadata between the service and the participating nodes.
 
@@ -103,22 +102,23 @@ Once this information is set, you are ready to use the AURORAL API to register y
 	-- **Use Editor**: This allows you to manually input the metadata for the dataset through an editor. 
 	-- **Upload TD**: This allows you to upload a Thing Description (TD) file, which follows the Web of Things (WoT) format.
 
+![enter image description here](https://i.postimg.cc/yNSCmyby/IU-options.png)
 
-		![enter image description here](https://i.postimg.cc/6pY0ps68/IU-options.png)
 In this case, given that the description of data template is provided, go to Upload TD and copy-paste the thing description of your data in the < Code > tab:
 		
-		![enter image description here](https://i.postimg.cc/7P3SLvmq/TDUI.png)
+![enter image description here](https://i.postimg.cc/BbprSYj4/TDUI.png)
+
+
 Then, click on + Create Item and your dataset description will be created.
 
-		After successfully registering the description of your datasets, it will appear in the list of datasets with a **NEW** label, as shown in the image below:
+After successfully registering the description of your datasets, it will appear in the list of datasets with a **NEW** label, as shown in the image below:
 
 
-		![enter image description here](https://i.postimg.cc/FK0HxvfR/registereditems.png)
+![enter image description here](https://i.postimg.cc/FK0HxvfR/registereditems.png)
 
-		By clicking on the item name, you will be able remove or edit the dataset description:
+By clicking on the item name, you will be able remove or edit the dataset description:
 
-
-		![enter image description here](https://i.postimg.cc/LskZ8L3N/removeedit.png)
+![enter image description here](https://i.postimg.cc/h40W1jp6/removeedit.png)
 
 
 2.1.**Using the API**:
@@ -157,8 +157,7 @@ Then, click on + Create Item and your dataset description will be created.
 
 Go to `/api/registation` and copy the WoT description of your data. 
 
-![enter image description here](https://i.postimg.cc/L6ShQnkp/registering1.png)
-
+![enter image description here](https://i.postimg.cc/zXds4Qmk/registering1.png)
  
 Then click execute and you will receive the following response, with a 201 code indicating that it was sucesfully registered:
 	
@@ -180,22 +179,34 @@ Once you have registered your datasets, follow these steps to display them in th
 
    - Navigate to the **Communities** section from the left-hand menu.
    - Locate the **Data Catalogue Community** and access it. This community enables your node to interact with the AURORAL Data Catalogue.
-				![enter image description here](https://i.postimg.cc/QxsNjwyG/communities.png)
-   
+				
+		![enter image description here](https://i.postimg.cc/Ss75dT7C/communities.png)
 
-   - To join the community, click on  **Update My Nodes** inside the Data Catalogue Community. You can do it just by pressing the red arrow on the node you are registering the dataset unti a green check mark appears. To remove a Node from the community,do the opposite
+   - To join the community, click on  **Update My Nodes** inside the Data Catalogue Community. You can do it just by pressing the red arrow on the node you are registering the dataset unti a green check mark appears.  
+	
 		
-		![enter image description here](https://i.postimg.cc/8PHpc42F/enable.png)
+	
+		![enter image description here](https://i.postimg.cc/c1h28zJN/enable.png)
 
-		This way, you enable the node where you registered your datasets to share the metadata with the community. This step ensures that the node's datasets are synchronized with the AURORAL platform.
+		This way, you enable the node where you registered your datasets to share the metadata with the community. This step ensures that the node's datasets are synchronized with the AURORAL platform. To remove a Node from the community, do the opposite.
 	   - Remember that you only need to update your node again if you use a different node in the future.
 
 3. **Enable Dataset for Public Access**:
 To be able to share data with the community you also need to enable the item (dataset) and change visibility level. For that:
    - Go to the **Items** section, where you will find the datasets registered through your node.
+   
+	   ![enter image description here](https://i.postimg.cc/HkqhgD6b/enable-item.png)
+   
    - Click on the dataset you wish to display.
    - Within the item view, click on **Enable Device** to make the dataset active.
+   
+   ![enter image description here](https://i.postimg.cc/L58yTHsF/enable2.png)
+   
    - In the **Visibility Level** settings, choose **Public with data under request**. This option allows users to discover the dataset in the catalogue and request access to the data.
+
+![enter image description here](https://i.postimg.cc/hGRpY8Gr/visibility.png)
+
+**Now you dataset registration process is over!**
 
 6. **Wait for Dataset to Appear**:
    - After enabling the dataset and setting the visibility, wait a few seconds. The dataset will automatically appear in the AURORAL Data Catalogue for other users to discover and request access.
@@ -211,3 +222,5 @@ Once these steps are completed, your dataset will be available to the public thr
 ## 8. FAQ
 
 (Add your content here...)
+
+
