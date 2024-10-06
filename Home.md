@@ -20,7 +20,7 @@
 
 ## What is the AURORAL Data Catalogue?
 
-The AURORAL Data Catalogue is an open data portal that provides a catalog of data resources from the entities participating in the AURORAL project. It serves as a key tool for showcasing and making accessible the datasets created within the project.
+The AURORAL Data Catalogue (http://auroraldatacatalogue.eu) is an open data portal that provides a catalog of data resources from the entities participating in the AURORAL project. It serves as a key tool for showcasing and making accessible the datasets created within the project.
 
 Unlike traditional data storage systems, the AURORAL Data Catalogue does not store data directly. Instead, it offers a centralized directory where resources are listed and linked to the locations (URIs) where the actual datasets are hosted. This approach ensures that data remains decentralized and under the control of the entities that produce it, promoting privacy and security.
 
@@ -89,7 +89,7 @@ Replace the following fields:
 Once this information is set, you are ready to use the AURORAL API to register your dataset.
 
 
-## How to Register a Dataset
+## How to Register a Dataset 
 
 1. **Access the Node**: - Open a web browser and navigate to the node using its IP address and port. The format is `http://<node-ip>:<port>`. - Example: `http://192.168.1.10:81` or `http://localhost:81`. 
 
@@ -98,7 +98,29 @@ Once this information is set, you are ready to use the AURORAL API to register y
 - **API**: You can use the AURORAL Open API to register datasets 
 - **Node UI**: You can also use the Node's web-based User Interface (UI) to do it
 
-	2.1.**Using the API**:
+
+	2.1. **Using the AURORAL Node UI**: 
+	Access the NODE UI and then go to the "My Node" section in the left-side menu. This section will allow you to magane the items available in your node, including datasets.
+
+	There are two ways to register a new dataset though the UI:
+
+	- Click on the **+ New item** button located on the right side of the page, as shown in the image above: You will be presented with two options: 
+	-- **Use Editor**: This allows you to manually input the metadata for the dataset through an editor. 
+	-- **Upload TD**: This allows you to upload a Thing Description (TD) file, which follows the Web of Things (WoT) format.
+
+		![enter image description here](https://i.postimg.cc/6pY0ps68/IU-options.png)
+In this case, given that the description of data template is provided, go to Upload TD and copy-paste the description of your data:
+		![enter image description here](https://i.postimg.cc/7P3SLvmq/TDUI.png)
+Then, click on + Create Item and your dataset description will be created.
+
+After successfully registering the description of your datasets, it will appear in the list of datasets with a **NEW** label, as shown in the image below:
+
+![enter image description here](https://i.postimg.cc/FK0HxvfR/registereditems.png)
+
+
+
+
+2.1.**Using the API**:
 
 Go to `/api/registation` and copy the WoT description of your data. 
 
@@ -108,6 +130,4 @@ Then click execute and you will receive the following response, with a 201 code 
 ![enter image description here](https://i.postimg.cc/9QR3GB4F/response1.png)
 
 For for detailed instructions on how to submit/update or delete metadata in the Web of Things (WoT) format please refer to the [AURORAL Open API documentation](https://auroralh2020.github.io/auroral-node-agent/) . 
-
-	2.2. **Using the Node UI**: 
 
