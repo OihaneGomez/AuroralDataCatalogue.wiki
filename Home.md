@@ -6,13 +6,14 @@
 
 1. [What is the AURORAL Data Catalogue?](#what-is-the-auroral-data-catalogue)
 2. [Prerequisites](#prerequisites)
-3. [Getting Started](#getting-started)
-4. [Configuring the Service](#configuring-the-service)
-5. [Running the Service](#running-the-service)
-6. [Monitoring and Logging](#monitoring-and-logging)
-7. [Common Issues and Troubleshooting](#common-issues-and-troubleshooting)
-8. [FAQ](#faq)
-9. [References](#references)
+3. [Describing your dataset](#describing-your-dataset)
+4. [How to Register a Dataset](#how-to-register-a-dataset)
+5. [Configuring the Service](#configuring-the-service)
+6. [Running the Service](#running-the-service)
+7. [Monitoring and Logging](#monitoring-and-logging)
+8. [Common Issues and Troubleshooting](#common-issues-and-troubleshooting)
+9. [FAQ](#faq)
+10. [References](#references)
 
 ---
 
@@ -30,7 +31,7 @@ This cataloging service supports a wide range of domains, including mobility, en
 
 ---
 
-Prerequisites
+## Prerequisites
 
 Before using the AURORAL Data Catalogue service, ensure you meet the following requirements:
 
@@ -41,3 +42,34 @@ Before using the AURORAL Data Catalogue service, ensure you meet the following r
 - **Community Membership**: Your node must be part of the Data Catalogue community within the AURORAL Neighbourhood Manager. This membership is required to facilitate the exchange of metadata between the service and the participating nodes.
 
 - **Web of Things (WoT) Description**: Datasets must be described using the Web of Things (WoT) format. This ensures that the metadata is standardized and compatible with the AURORAL ecosystem.
+
+---
+## Describing your dataset
+
+
+
+
+## How to Register a Dataset
+
+1. **Access the Node**: - Open a web browser and navigate to the node using its IP address and port. The format is `http://<node-ip>:<port>`. - Example: `http://192.168.1.10:81` or `http://localhost:81`. 
+
+2. **Choose an Interface**: - You have two options for interacting with the node: 
+
+- **API**: You can use the AURORAL Open API to register datasets 
+- **Node UI**: You can also use the Node's web-based User Interface (UI) to do it
+
+	2.1.**Using the API**:
+
+
+Domain must be 
+
+
+	For for detailed instructions on how to submit/update or delete metadata in the Web of Things (WoT) format please refer to the [AURORAL Open API documentation](https://auroralh2020.github.io/auroral-node-agent/) . 
+
+
+
+
+	2.2. **Using the Node UI**: 
+
+
+
