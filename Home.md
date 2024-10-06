@@ -1,3 +1,4 @@
+
 # AURORAL Data Catalogue 
 
 ---
@@ -8,9 +9,7 @@
 2. [Prerequisites](#prerequisites)
 3. [Describing your dataset](#describing-your-dataset)
 4. [How to Register a Dataset in the Node](#how-to-register-a-dataset-in-the-node)
-5. [Configuring the Service](#configuring-the-service)
-6. [Running the Service](#running-the-service)
-7. [Monitoring and Logging](#monitoring-and-logging)
+5. [How to display it in the AURORAL Data Catalogue](#how-to-display-it-in-the-auroral-data-catalogue)
 8. [Common Issues and Troubleshooting](#common-issues-and-troubleshooting)
 9. [FAQ](#faq)
 10. [References](#references)
@@ -123,11 +122,40 @@ Then, click on + Create Item and your dataset description will be created.
 
 
 2.1.**Using the API**:
-		Go to `/api/registation` and copy the WoT description of your data. 
-		**NOTE:** when using the API to register a dataset, it is necessary to make a slight modification to the Thing 	Description (TD). Below, we include the modified TD description that should be used for registration.
 	
+**NOTE:** when using the API to register a dataset, it is necessary to make a slight modification to the Thing 	Description (TD). Below, we include the modified TD description that should be used for registration.
+```json	
+{
+"td": {
+  "@context": [
+    "https://www.w3.org/2019/wot/td/v1",
+    {
+      "adp": "https://auroral.iot.linkeddata.es/def/adapters#",
+      "om": "http://www.ontology-of-units-of-measure.org/resource/om-2/",
+      "geo": "http://www.w3.org/2003/01/geo/wgs84_pos#",
+      "schema": "https://schema.org/"
+    }
+  ],
+  "security": [
+    "nosec_sc"
+  ],
+  "securityDefinitions": {
+    "nosec_sc": {
+      "scheme": "nosec"
+    }
+  },
+  "title": "The title for your dataset",
+  "@type": "adp:Dataset",
+  "domain": "Your doain",
+  "provider":"The name of your company/institution",
+  "description": "A description of your dataset",
+  "url": "The url for accesing your data"
+   },
+    "avatar": "nostrud sunt"
+}
+ ```
 
- 
+Go to `/api/registation` and copy the WoT description of your data. 
 
 ![enter image description here](https://i.postimg.cc/L6ShQnkp/registering1.png)
 
@@ -138,3 +166,48 @@ Then click execute and you will receive the following response, with a 201 code 
 
 For for detailed instructions on how to submit/update or delete metadata in the Web of Things (WoT) format please refer to the [AURORAL Open API documentation](https://auroralh2020.github.io/auroral-node-agent/) . 
 
+
+## How to display them in the AURORAL Data Catalogue
+
+
+Once you have registered your datasets, follow these steps to display them in the AURORAL Data Catalogue:
+
+1. **Access the AURORAL Platform**:
+   - Log in to the [AURORAL Platform](https://auroral.bavenir.eu/).
+   
+2. **Join the Data Catalogue Community**:
+**Note**: This step only needs to be done the first time you use a node to register datasets. If you use a different node in the future, you'll need to repeat this process for that node.
+
+   - Navigate to the **Communities** section from the left-hand menu.
+   - Locate the **Data Catalogue Community** and access it. This community enables your node to interact with the AURORAL Data Catalogue.
+				![enter image description here](https://i.postimg.cc/QxsNjwyG/communities.png)
+   
+
+   - To join the community, click on  **Update My Nodes** inside the Data Catalogue Community. You can do it just by pressing the red arrow on the node you are registering the dataset unti a green check mark appears. To remove a Node from the community,do the opposite
+		
+		![enter image description here](https://i.postimg.cc/8PHpc42F/enable.png)
+
+		This way, you enable the node where you registered your datasets to share the metadata with the community. This step ensures that the node's datasets are synchronized with the AURORAL platform.
+	   - Remember that you only need to update your node again if you use a different node in the future.
+
+3. **Enable Dataset for Public Access**:
+To be able to share data with the community you also need to enable the item (dataset) and change visibility level. For that:
+   - Go to the **Items** section, where you will find the datasets registered through your node.
+   - Click on the dataset you wish to display.
+   - Within the item view, click on **Enable Device** to make the dataset active.
+   - In the **Visibility Level** settings, choose **Public with data under request**. This option allows users to discover the dataset in the catalogue and request access to the data.
+
+6. **Wait for Dataset to Appear**:
+   - After enabling the dataset and setting the visibility, wait a few seconds. The dataset will automatically appear in the AURORAL Data Catalogue for other users to discover and request access.
+
+Once these steps are completed, your dataset will be available to the public through the AURORAL Data Catalogue.
+
+
+
+## 7. Common Issues and Troubleshooting
+
+(Add your content here...)
+
+## 8. FAQ
+
+(Add your content here...)
