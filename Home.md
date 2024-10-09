@@ -95,7 +95,7 @@ Once this information is set, you are ready to use the AURORAL API to register y
 
 
 	2.1. **Using the AURORAL Node UI**: 
-	Access the NODE UI and then go to the "My Node" section in the left-side menu. This section will allow you to magane the items available in your node, including datasets.
+	Access the NODE UI by adding `/ui` at the end of your node url (example `http://localhost:81/ui`) and then go to the "My Node" section in the left-side menu. This section will allow you to magane the items available in your node, including datasets.
 
 	There are two ways to register a new dataset though the UI:
 
